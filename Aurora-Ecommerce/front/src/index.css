@@ -1,0 +1,42 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.carousel-dots li button {
+  background: #999 !important;
+}
+
+.carousel-dots li.slick-active button {
+  background: #333 !important;
+}
+
+.slick-prev, .slick-next {
+  font-size: 20px !important;
+  color: black !important;
+  background: white !important;
+  border-radius: 50% !important;
+  z-index: 1 !important;
+  height: 40px !important;
+  width: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.slick-prev:hover, .slick-next:hover {
+  color: black !important;
+  background: #f0f0f0 !important;
+}
+
+.zoomable-image-container {
+  overflow: hidden;
+  border-radius: 8px; 
+}
+
+.zoomable-image {
+  transition: transform 0.3s ease;
+}
+
+.zoomable-image:hover {
+  transform: scale(1.2);
+}

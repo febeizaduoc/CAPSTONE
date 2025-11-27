@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic[email]
+pydantic-settings
+alembic
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+mercadopago
+python-jose[cryptography]
+argon2-cffi
+google-genai
